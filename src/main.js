@@ -2,9 +2,9 @@
 
 // Everything you'll want to change before launch lives here.
 const CONFIG = {
-  status: "preorder", // "preorder" | "available"
+  status: "available", // "preorder" | "available"
   price: "$19.99", // keep it the same as Amazon
-  shipNote: "Ships by December 15 · Free Shipping on 2+ copies", // once books are in hand: "Ships within 3 business days."
+  shipNote: "Ships within 3 business days · Free Shipping on 2+ copies",
   deadline: "", // e.g. "Pre-orders close November 19." — empty hides the line
   shopUrl: "https://shop.lookupfin.com/cart/57894542016678:1?channel=buy_button", // Shopify checkout link: /cart/VARIANT_ID:QUANTITY
   maxQty: 5, // cap on the quantity picker; bigger orders email for a quote
