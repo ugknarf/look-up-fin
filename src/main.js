@@ -20,8 +20,8 @@ function applyConfig() {
   const preorder = CONFIG.status === "preorder";
   document.querySelectorAll("[data-buy-label]").forEach((el) => {
     // every buy button: "Preorder – $19.99" (or "Buy – $19.99" once books ship)
-    el.textContent = el.dataset.buyLabel === "signed"
-      ? `${preorder ? "Preorder" : "Buy"} a signed copy` // the title-page button
+    el.textContent = el.dataset.buyLabel === "hero"
+      ? (preorder ? "Preorder now" : "Buy Now") // the title-page button
       : `${preorder ? "Preorder" : "Buy"} – ${CONFIG.price}`;
   });
   document.querySelectorAll("[data-price]").forEach((el) => (el.textContent = CONFIG.price));
