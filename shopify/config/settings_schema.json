@@ -37,7 +37,7 @@
         "type": "text",
         "id": "ship_note",
         "label": "Shipping note",
-        "default": "Ships by mid-December · Free Shipping on 2+ copies"
+        "default": "Ships within 3 business days · Shipping from $5"
       },
       {
         "type": "text",
